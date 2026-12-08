@@ -20,17 +20,18 @@ To request the files, [open an issue](https://github.com/chrigell/climatology_II
 
 Download or clone this repository. In RStudio, set the working directory to the folder containing `README.md`.
 
-**Figures 1–2 (climate):** Put the three NetCDF files listed above in `inputs/` next to `README.md`, keeping their original filenames. The [extraction script](scripts/Extract_ModE_RA_Subset.R) prepares the inputs and the [analysis script](scripts/Famine_1770_Analysis.R) produces the figures. Run these commands in the R console:
+**Figures 1–2 (climate):** Create an `inputs/` folder next to `README.md` and put the three NetCDF files listed above there, keeping their original filenames. The [analysis script](scripts/Famine_1770_Analysis.R) reads the files directly. From the repository folder, run these commands in the R console:
 
 ```r
-install.packages(c("ncdf4", "maps"))  # first time only
-source("scripts/Extract_ModE_RA_Subset.R")
-source("scripts/Famine_1770_Analysis.R")
+install.packages(c("ncdf4", "maps", "fields"))  # first time only
+setwd("inputs")
+source("../scripts/Famine_1770_Analysis.R", encoding = "UTF-8")
+setwd("..")
 ```
 
-**Figure 3 (mortality):** Run the [mortality script](scripts/Plot_Mortality.R) in the R console with `source("scripts/Plot_Mortality.R")`. No extra files or packages are needed.
+Find both figures in RStudio’s Plots pane and save them with **Export**. The rainfall anomalies are printed in the console.
 
-New figures and tables go to `results/`.
+**Figure 3 (mortality):** From the repository folder, run the [mortality script](scripts/Plot_Mortality.R) with `source("scripts/Plot_Mortality.R")`. No extra files or packages are needed. The SVG and CSV go to `results/`.
 
 ## Citation
 
