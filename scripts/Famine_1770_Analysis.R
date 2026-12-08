@@ -1,7 +1,6 @@
 library(ncdf4)
 library(maps)
 library(fields)
-#setwd("C:/Users/Startklar/OneDrive - Universität für Bodenkultur Wien/Bern/kurse/Climatology/exercises")
 
 ####### SETUP (für beide Figures)
 prec <- nc_open("ModE-RA_ensmean_totprec_abs_1420-2009.nc")
