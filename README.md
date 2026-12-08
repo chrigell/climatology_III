@@ -14,7 +14,7 @@ Figures 1–2 use the following ModE-RA monthly ensemble-mean NetCDF files ([Val
 
 To request the files, [open an issue](https://github.com/chrigell/climatology_III/issues).
 
-[Figure 3](plots/Figure_3_mortality.svg) and the [mortality data](data/Mortality_departure_pct.csv) are adapted from [Pfister and Brázdil (2006, Fig. 6)](https://doi.org/10.5194/cp-2-115-2006) and shared under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
+[Figure 3](plots/Figure_3_mortality.svg) and the [mortality data](data/) are adapted from [Pfister and Brázdil (2006, Fig. 6)](https://doi.org/10.5194/cp-2-115-2006) and shared under [CC BY-NC-SA 2.5](https://creativecommons.org/licenses/by-nc-sa/2.5/).
 
 ## Usage
 
