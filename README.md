@@ -29,7 +29,7 @@ source("../scripts/Famine_1770_Analysis.R", encoding = "UTF-8")
 setwd("..")
 ```
 
-Find both figures in RStudio’s Plots pane and save them with **Export**. The rainfall anomalies are printed in the console.
+Both figures are saved as separate SVGs in `results/`, at fixed sizes. The rainfall anomalies are printed in the console.
 
 **Figure 3 (mortality):** From the repository folder, run the [mortality script](scripts/Plot_Mortality.R) with `source("scripts/Plot_Mortality.R")`. No extra files or packages are needed. The SVG and CSV go to `results/`.
 
