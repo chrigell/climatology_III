@@ -42,6 +42,6 @@ Hechenberger, S. and Wenger, C. (2026) *The Great Famine of 1770–72: Why did t
 
 The code is provided for academic and reproducibility purposes and accompanies a course poster. No warranty is provided regarding its suitability for other usage.
 
-**AI use disclosure:** We used ChatGPT (GPT-6.2) for help with the R code. We checked the scripts and their outputs and take responsibility for the final analysis.
+**AI use disclosure:** We used ChatGPT (GPT-6.2) and Claude (Sonnet 5.5) for help with the R code. We checked the scripts and their outputs and take responsibility for the final analysis.
 
 <a href="https://github.com/chrigell/climatology_III">Code</a> © 2026 by Silvia Hechenberger and Christian Wenger is licensed under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a><img src="https://mirrors.creativecommons.org/presskit/icons/cc.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;"><img src="https://mirrors.creativecommons.org/presskit/icons/by.svg" alt="" style="max-width: 1em;max-height:1em;margin-left: .2em;">
